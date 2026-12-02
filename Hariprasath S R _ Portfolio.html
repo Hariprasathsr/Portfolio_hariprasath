@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Hariprasath S R | Portfolio</title>
+<style>
+:root{
+  --bg:#f7f8fb;--surface:#ffffff;--text:#1b2433;--muted:#5b667a;--accent:#1d3b8b;--accent-soft:#e6ecfa;--border:#dfe4ee;
+  box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
+  color-scheme:light;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#0f1420;--surface:#171e2d;--text:#e8ecf4;--muted:#9aa6bd;--accent:#8fb0ff;--accent-soft:#1f2a45;--border:#27314a;color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#0f1420;--surface:#171e2d;--text:#e8ecf4;--muted:#9aa6bd;--accent:#8fb0ff;--accent-soft:#1f2a45;--border:#27314a;color-scheme:dark;
+}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font-family:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;line-height:1.6}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{max-width:900px;margin:0 auto;padding:0 20px}
+header.nav{position:sticky;top:env(safe-area-inset-top,0px);background:var(--bg);border-bottom:1px solid var(--border);z-index:5}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:10}
+.nav .wrap{display:flex;justify-content:space-between;align-items:center;padding-top:12px;padding-bottom:12px;gap:12px;flex-wrap:wrap}
+.logo{font-weight:700}
+.nav nav{display:flex;gap:16px;flex-wrap:wrap;font-size:.92rem}
+.nav nav a{color:var(--muted)}
+.hero{padding:64px 0 40px}
+.hero h1{font-size:clamp(2rem,6vw,3rem);margin:0 0 6px;line-height:1.15}
+.hero .role{color:var(--accent);font-weight:600;font-size:1.15rem;margin:0 0 16px}
+.hero p{max-width:640px;color:var(--muted);margin:0 0 24px}
+.btns{display:flex;gap:10px;flex-wrap:wrap}
+.btn{display:inline-block;padding:10px 18px;border-radius:8px;border:1px solid var(--accent);font-weight:600;font-size:.95rem}
+.btn.primary{background:var(--accent);color:var(--bg)}
+.btn:hover{text-decoration:none;opacity:.88}
+section{padding:36px 0}
+h2{font-size:1.5rem;margin:0 0 18px;padding-bottom:8px;border-bottom:2px solid var(--accent-soft)}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:20px;margin-bottom:14px}
+.card h3{margin:0;font-size:1.08rem}
+.meta{display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px;color:var(--muted);font-size:.9rem;margin:2px 0 10px}
+.card ul{margin:8px 0 0;padding-left:1.2em}
+.card li{margin-bottom:6px}
+.card p{margin:6px 0 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.chip{background:var(--accent-soft);color:var(--accent);padding:4px 12px;border-radius:999px;font-size:.85rem;font-weight:500}
+.skill-title{font-weight:700;margin:0}
+.contact{text-align:center}
+.contact p{color:var(--muted)}
+footer{text-align:center;color:var(--muted);font-size:.85rem;padding:28px 0 36px;border-top:1px solid var(--border)}
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap">
+    <span class="logo">Hariprasath S R</span>
+    <nav>
+      <a href="#about">About</a><a href="#experience">Experience</a><a href="#skills">Skills</a>
+      <a href="#projects">Projects</a><a href="#education">Education</a><a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+
+<div class="hero">
+  <h1>Hi, I’m Hariprasath S R</h1>
+  <p class="role">Digital Content Associate at Amazon · B.E. CSE Graduate</p>
+  <p>I combine a software development background with hands-on experience in content operations at Amazon. I enjoy building practical solutions and learning new technologies.</p>
+  <div class="btns">
+    <a class="btn primary" href="#contact">Get in touch</a>
+    <a class="btn" href="https://github.com/Hariprasathsr" target="_blank" rel="noopener">GitHub</a>
+    <a class="btn" href="https://www.linkedin.com/in/hari-prasath-093a95221/" target="_blank" rel="noopener">LinkedIn</a>
+  </div>
+</div>
+
+<section id="about">
+  <h2>About Me</h2>
+  <div class="card">
+    <p>B.E. CSE graduate (2024) with a strong foundation in software development and hands-on experience as a Digital Content Associate at Amazon. Proficient in Python, SQL, Advanced Excel, Git, and GitHub, with strong communication skills. Passionate about building practical solutions and contributing to impactful projects in a dynamic work environment.</p>
+    <p>Based in Chennai, India.</p>
+  </div>
+</section>
+
+<section id="experience">
+  <h2>Experience</h2>
+  <div class="card">
+    <h3>Digital Content Associate</h3>
+    <div class="meta"><span>Amazon · Chennai, India</span><span>May 2025 – Present</span></div>
+    <ul>
+      <li>Manage and update digital content using internal tools such as EDP, MC, and Slate, ensuring accuracy and quality of catalog information.</li>
+      <li>Use Advanced Excel to analyze, clean, and validate large sets of content data.</li>
+      <li>Investigate, resolve, and escalate content-related tickets within defined timelines, following standard procedures.</li>
+      <li>Collaborate with cross-functional teams using strong written and verbal communication to deliver timely resolutions.</li>
+    </ul>
+  </div>
+</section>
+
+<section id="skills">
+  <h2>Skills</h2>
+  <div class="grid">
+    <div class="card"><p class="skill-title">Programming</p><div class="chips"><span class="chip">Python</span><span class="chip">SQL</span><span class="chip">C++</span><span class="chip">Java</span><span class="chip">JavaScript</span></div></div>
+    <div class="card"><p class="skill-title">Web Development</p><div class="chips"><span class="chip">HTML</span><span class="chip">CSS</span><span class="chip">Node.js</span><span class="chip">MySQL</span></div></div>
+    <div class="card"><p class="skill-title">Tools</p><div class="chips"><span class="chip">Advanced Excel</span><span class="chip">Git</span><span class="chip">GitHub</span><span class="chip">MS Office</span></div></div>
+    <div class="card"><p class="skill-title">Workplace</p><div class="chips"><span class="chip">EDP</span><span class="chip">MC</span><span class="chip">Slate</span><span class="chip">Ticketing</span><span class="chip">Communication</span></div></div>
+  </div>
+</section>
+
+<section id="projects">
+  <h2>Projects</h2>
+  <div class="grid">
+    <div class="card"><h3>Weather Dashboard</h3><div class="meta"><span>Feb 2022</span></div><p>Weather app with a search function for city-specific weather details.</p></div>
+    <div class="card"><h3>E-Commerce Prototype (A-Z Mart)</h3><div class="meta"><span>Aug 2021</span></div><p>Frontend prototype showcasing trending clothing and digital accessories.</p></div>
+    <div class="card"><h3>Validation Form</h3><div class="meta"><span>May 2024</span></div><p>HTML, CSS, and JavaScript form with real-time validation of name, email, and password inputs.</p></div>
+    <div class="card"><h3>Drum-Kit</h3><div class="meta"><span>Dec 2023</span></div><p>Interactive drum player controlled by keyboard or on-screen pads, built with HTML, CSS, and JavaScript.</p></div>
+  </div>
+  <p><a href="https://github.com/Hariprasathsr" target="_blank" rel="noopener">See more on GitHub →</a></p>
+</section>
+
+<section id="publications">
+  <h2>Publication</h2>
+  <div class="card">
+    <h3>Optimizing Customer Segmentation through Machine Learning</h3>
+    <div class="meta"><span>IEEE IC2PCT 2024</span></div>
+    <p><a href="https://doi.org/10.1109/IC2PCT60090.2024.10486699" target="_blank" rel="noopener">DOI: 10.1109/IC2PCT60090.2024.10486699</a></p>
+  </div>
+</section>
+
+<section id="education">
+  <h2>Education</h2>
+  <div class="card"><h3>B.E. in Computer Science and Engineering</h3><div class="meta"><span>Saveetha Engineering College, Chennai</span><span>2024</span></div><p>GPA: 8.58/10</p></div>
+  <div class="card"><h3>Class XII</h3><div class="meta"><span>Nazareth Matriculation Higher Secondary School, Chennai</span><span>2020</span></div><p>Aggregate: 74.5%</p></div>
+  <div class="card"><h3>Class X</h3><div class="meta"><span>Jawaharlal Nehru Vidhyalaya Matriculation School, Chennai</span><span>2018</span></div><p>Aggregate: 89%</p></div>
+</section>
+
+<section id="contact" class="contact">
+  <h2>Contact</h2>
+  <p>Open to opportunities and conversations. Feel free to reach out.</p>
+  <div class="btns" style="justify-content:center">
+    <a class="btn primary" href="mailto:hariprasathsr25@gmail.com">Email</a>
+    <a class="btn" href="tel:+917871321294">+91 7871321294</a>
+    <a class="btn" href="https://www.linkedin.com/in/hari-prasath-093a95221/" target="_blank" rel="noopener">LinkedIn</a>
+    <a class="btn" href="https://github.com/Hariprasathsr" target="_blank" rel="noopener">GitHub</a>
+  </div>
+</section>
+
+</main>
+
+<footer>© 2026 Hariprasath S R · Chennai, India</footer>
+
+</body>
+</html>
